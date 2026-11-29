@@ -54,14 +54,15 @@ GTIHUB: https://github.com/whitehackergeo/games-moding
 ```text
 .
 ├── README.md
-├── REPORT.md
-├── build_crack.py
-├── steam_stub.c
-├── core/
-├── data/
-├── functions.tsv
-├── recon.txt
-└── SuperHexagon.c
+└── SuperHexagon/
+    ├── REPORT.md
+    ├── build_crack.py
+    ├── steam_stub.c
+    ├── core/
+    ├── data/
+    ├── functions.tsv
+    ├── recon.txt
+    └── SuperHexagon.c
 ```
 
 ---
@@ -71,7 +72,7 @@ GTIHUB: https://github.com/whitehackergeo/games-moding
 Each game may have its own patcher, but the Super Hexagon patcher works like this:
 
 ```powershell
-python build_crack.py
+python SuperHexagon/build_crack.py
 ```
 
 It will:
@@ -87,7 +88,7 @@ It will:
 To restore the original files:
 
 ```powershell
-python build_crack.py --revert
+python SuperHexagon/build_crack.py --revert
 ```
 
 ---
