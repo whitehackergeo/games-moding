@@ -1,0 +1,12 @@
+<SETTINGS>
+    <fullscreen>0</fullscreen>
+    <soundenabled>1</soundenabled>
+    <vsync>1</vsync>
+    <vcrash>0</vcrash>
+    <scale>1.000000000</scale>
+    <arcademode>1</arcademode>
+    <firstlaunchflag>0</firstlaunchflag>
+    <username>PLAYER</username>
+    <musicvolume>10</musicvolume>
+    <soundvolume>10</soundvolume>
+</SETTINGS>

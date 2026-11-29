@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+export.log
+
+# IDA working files that can be regenerated
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.i64
